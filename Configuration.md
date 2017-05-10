@@ -1,4 +1,6 @@
 
+## Configuration
+
 ### Enable the Modude 
 Configuration of you module is available in Settings >> Modules >> Interfaces >> Splash 
 
@@ -7,4 +9,6 @@ Configuration of you module is available in Settings >> Modules >> Interfaces >>
 
 ### Connect to your Splash account
 
-First, you need to create access keys for you module in our website. To do so, on Splash workspace, go to Servers >> Add a Server and note your id & encryption keys. 
+First, you need to create access keys for you module in our website. To do so, on Splash workspace, go to **Servers** >> **Add a Server** and note your id & encryption keys. 
+
+Then, enter the keys on Module's configuration (take care not to forget any character). 
