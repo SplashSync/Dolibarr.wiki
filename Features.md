@@ -12,7 +12,7 @@ By importing and synchronizing all your sales informations, you can access all y
 #### Synchronize Products Stocks
 Centralize your products stocks from Dolibarr to any kind of applications.
 
-#### Marge all your customers data
+#### Merge all your customers data
 Once all your modules connected, use the Object Linked to identify and merge all your customers profiles into a single Splash entity. 
 This way, all similar informations will be shared and synchronized anywhere, from CRM to E-Commerce.
 
