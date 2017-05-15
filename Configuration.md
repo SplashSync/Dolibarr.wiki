@@ -21,6 +21,8 @@ Then, enter the keys on Module's configuration (take care not to forget any char
 
 To work correctly, this module need few parameters to be selected. These defaults values will be used upon objects creation/modification.
 
+![](https://raw.githubusercontent.com/wiki/SplashSync/Dolibarr/img/screenshot_4.png)
+
 ##### Default Language
 Select which language package module should use for communication with Splash Server.
 
@@ -31,3 +33,10 @@ Be aware Splash Module will take care of Users rights policy, this user must hav
 
 ##### Default Warehouse / Bank Account / Payment Method
 Define these values to be used if no value is specified. 
+
+### Check results of Self-Tests
+
+Each time you update your configuration, module will verify your parameters and ensure communication with Splash is working fine. 
+Ensure all tests are passed... this is critical!
+
+![](https://raw.githubusercontent.com/wiki/SplashSync/Dolibarr/img/screenshot_5.png)
