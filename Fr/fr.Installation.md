@@ -1,11 +1,11 @@
 ## Installation
 
-* Download latest stable version here : [Splash Modules](http://www.splashsync.com/en/modules/)
-* Copy module contents on Dolibarr htdocs folder (htdocs/splash) 
-* Enable & Configure the module
+* Téléchargez la dernière version stable ici : [Splash Modules](http://www.splashsync.com/fr/modules/)
+* Copier le contenu du module sur le dossier Dolibarr htdocs (htdocs/splash) 
+* Activer et configurer le module
 
-## Requirements
+## Configuration minimale
 
 * PHP 5.6+ | PHP 7.0+
-* Dolibarr 3.7+
-* An active Splash Sync User Account
+* Dolibarr 4.0 ou supérieur
+* Un compte Splash Sync actif

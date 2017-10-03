@@ -7,5 +7,5 @@
 ## Requirements
 
 * PHP 5.6+ | PHP 7.0+
-* Dolibarr 3.7+
+* Dolibarr 4.0 or later
 * An active Splash Sync User Account
