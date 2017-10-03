@@ -1,0 +1,1 @@
+Language [En](https://github.com/SplashSync/Dolibarr/wiki) [Fr](https://github.com/SplashSync/Dolibarr/wiki)
