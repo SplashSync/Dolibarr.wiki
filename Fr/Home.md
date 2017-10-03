@@ -1,4 +1,4 @@
-# Splash Sync Module for Dolibarr
+# Module Splash Sync pour Dolibarr
 
 Welcome to the Dolibarr Module's Documentation!
 
