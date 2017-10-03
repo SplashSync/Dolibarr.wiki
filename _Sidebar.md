@@ -8,7 +8,7 @@
 * [Accueil](https://github.com/SplashSync/Dolibarr/wiki/fr.Home) 
 * [Fonctionnalités](https://github.com/SplashSync/Dolibarr/wiki/fr.Features) 
 * [Installation](https://github.com/SplashSync/Dolibarr/wiki/fr.Installation) 
-* [Configuration](https://github.com/SplashSync/Dolibarr/wiki/fr.Configurations) 
+* [Configuration](https://github.com/SplashSync/Dolibarr/wiki/fr.Configuration) 
 
 ### Developpers Docs
 
