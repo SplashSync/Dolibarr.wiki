@@ -1,8 +1,8 @@
 # Module Splash Sync pour Dolibarr
 
-Bienvenu sur la documentation française du Module Dolibarr!
+Bienvenue sur la documentation française du Module Dolibarr!
 
-Ce module implémente le connecteur Splash Sync pour l'ERP Dolibarr. Il donne accès à de multiples objets pour permettre leur synchronisation automatique via le protocole Splash Snc. 
+Ce module implémente le connecteur Splash Sync pour l'ERP Dolibarr. Il donne accès à de multiples objets pour permettre leur synchronisation automatique via le protocole Splash Sync. 
 
 ## Sommaire 
 

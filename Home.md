@@ -2,7 +2,7 @@
 
 Welcome to the Dolibarr Module's Documentation!
 
-This module implement Splash Sync connector for Dolibarr ERP. It provide access to multiples Objects for automated synchonisation though Splash Sync dedicated protocol.
+This module implement Splash Sync connector for Dolibarr ERP. It provide access to multiples Objects for automated synchonization though Splash Sync dedicated protocol.
 
 ## Summary 
 
