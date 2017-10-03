@@ -1,18 +1,18 @@
 # Module Splash Sync pour Dolibarr
 
-Welcome to the Dolibarr Module's Documentation!
+Bienvenu sur la documentation française du Module Dolibarr!
 
-This module implement Splash Sync connector for Dolibarr ERP. It provide access to multiples Objects for automated synchonisation though Splash Sync dedicated protocol.
+Ce module implémente le connecteur Splash Sync pour l'ERP Dolibarr. Il donne accès à de multiples objets pour permettre leur synchronisation automatique via le protocole Splash Snc. 
 
-## Summary 
+## Sommaire 
 
-This documentation will focus on:
+Cette documentation traite de:
 
-* [Features & Benefits](https://github.com/SplashSync/Dolibarr/wiki/Features)
-* [Module Installation](https://github.com/SplashSync/Dolibarr/wiki/Installation)
-* [Module Configuration](https://github.com/SplashSync/Dolibarr/wiki/Configuration)
+* [Fonctionnalités & Avantages](https://github.com/SplashSync/Dolibarr/wiki/fr.Features)
+* [Installation du Module](https://github.com/SplashSync/Dolibarr/wiki/fr.Installation)
+* [Configuration du Module](https://github.com/SplashSync/Dolibarr/wiki/fr.Configuration)
 
-## More about Splash
-This module is part of [SplashSync](http://www.splashsync.com) project. 
+## En savoir plus sur Splash
+Ce module fait parti du projet [SplashSync](http://www.splashsync.com). 
 
-For more informations about Splash Sync, the way it works and how you can use it to connect your applications, please refer our [online documentation](http://www.splashsync.com).
+Pour plus d'informations sur Splash Sync, la façon dont fonctionne la synchronisation et comment y connecter toutes vos applications, rendez-vous sur la [documentation en ligne](http://www.splashsync.com/fr).
