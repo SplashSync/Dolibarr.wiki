@@ -1,6 +1,6 @@
 ## Installation
 
-* Download latest stable version here : [Splash Modules](http://www.splashsync.com/en/modules/)
+* Download latest stable version here : [Splash Modules](http://www.splashsync.com/en/)
 * Copy module contents on Dolibarr htdocs folder (htdocs/splash) 
 * Enable & Configure the module
 
