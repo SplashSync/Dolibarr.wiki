@@ -1,42 +1,43 @@
 
 ## Configuration
 
-### Enable the Modude 
-Configuration of you module is available in Settings >> Modules >> Interfaces >> Splash 
+### Activez le Modude 
+La configuration du module est disponible dans la configuration de Dolibarr **Configuration >> Modules >> Interfaces >> Splash** 
 
 ![](https://raw.githubusercontent.com/wiki/SplashSync/Dolibarr/img/screenshot_1.png)
 
 
-### Connect to your Splash Account
+### Connectez vous à votre compte Splash
 
-First, you need to create access keys for you module in our website. To do so, on Splash workspace, go to **Servers** >> **Add a Server** and note your id & encryption keys. 
+D'abord, vous devez créer des clés d'accès pour votre module sur notre site. Pour ce faire, sur votre compte Splash, allez sur ** Serveurs ** >> ** Ajoutez un serveur ** et notez vos clés d'identification et de cryptage qui vous seront données.
 
 ![](https://raw.githubusercontent.com/wiki/SplashSync/Dolibarr/img/screenshot_2.png)
 
-Then, enter the keys on Module's configuration (take care not to forget any character). 
+Ensuite, entrez les clés de la configuration du module (attention à ne pas oublier de caractère).
 
 ![](https://raw.githubusercontent.com/wiki/SplashSync/Dolibarr/img/screenshot_3.png)
 
-### Setup default Parameters
+### Configurer les paramètres par défaut
 
-To work correctly, this module need few parameters to be selected. These defaults values will be used upon objects creation/modification.
+Pour fonctionner correctement, le module a besoin de quelques paramètres. 
+Ces valeurs par défaut seront utilisées lors de la création / modification des objets.
 
 ![](https://raw.githubusercontent.com/wiki/SplashSync/Dolibarr/img/screenshot_4.png)
 
-##### Default Language
-Select which language package module should use for communication with Splash Server.
+##### Langue par défaut
+Sélectionnez la langue par défaut à utiliser pour la communication avec les serveurs de Splash.
 
-##### Default User
-Select which user will be used for all actions executed by Splash Module. 
-We highly recommend creation of a dedicated user for Splash. 
-Be aware Splash Module will take care of Users rights policy, this user must have appropriated right on Dolibarr.
+##### User par défaut
+Sélectionnez l'utilisateur qui sera utilisé pour toutes les actions exécutées par le module Splash.
+Nous recommandons fortement la création d'un utilisateur **dédié** pour Splash.
+Soyez conscient que le module Splash prends en compte la configuration des droits des utilisateurs, cet utilisateur doit donc disposer des droit appropriés pour interagir avec Dolibarr.
 
-##### Default Warehouse / Bank Account / Payment Method
-Define these values to be used if no value is specified. 
+##### Entrepôt / Compte bancaire / Méthode de Paiement
+Définissez ces valeurs à utiliser si aucune valeur n'est spécifiée. 
 
-### Check results of Self-Tests
+### Vérifiez les résultats des Self-Tests
 
-Each time you update your configuration, module will verify your parameters and ensure communication with Splash is working fine. 
-Ensure all tests are passed... this is critical!
+Chaque fois que vous mettez à jour votre configuration, le module vérifiera vos paramètres et vous assurera que la communication avec Splash fonctionne bien.
+Assurez-vous que tous les tests sont passés ... c'est critique!
 
 ![](https://raw.githubusercontent.com/wiki/SplashSync/Dolibarr/img/screenshot_5.png)
