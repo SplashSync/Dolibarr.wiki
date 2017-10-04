@@ -19,7 +19,7 @@ De cette façon, toutes les informations similaires seront partagées et synchro
 
 #### Consolidez et Simplifiez votre gestion financière!
 
-Les commandes et les factures seront automatiquement importées à partir de votre E-Commerce, du point de vente ou de toute autre application que vous pouvez vous connecter!
+Les commandes et les factures seront automatiquement importées à partir de votre E-Commerce, du point de vente ou de toute autre application que vous pouvez connecter!
 
 Votre analyse financière est plus facile ... et sans effort.
 

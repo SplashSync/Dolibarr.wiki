@@ -1,7 +1,7 @@
 
 ## Configuration
 
-### Activez le Modude 
+### Activez le Module 
 La configuration du module est disponible dans la configuration de Dolibarr **Configuration >> Modules >> Interfaces >> Splash** 
 
 ![](https://raw.githubusercontent.com/wiki/SplashSync/Dolibarr/img/screenshot_1.png)
