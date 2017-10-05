@@ -24,11 +24,15 @@ To work correctly, this module need few parameters to be selected. These default
 ![](https://raw.githubusercontent.com/wiki/SplashSync/Dolibarr/img/screenshot_4.png)
 
 ##### Default Language
+
 Select which language package module should use for communication with Splash Server.
 
 ##### Default User
+
 Select which user will be used for all actions executed by Splash Module. 
+
 We highly recommend creation of a dedicated user for Splash. 
+
 Be aware Splash Module will take care of Users rights policy, this user must have appropriated right on Dolibarr.
 
 ##### Default Warehouse / Bank Account / Payment Method
